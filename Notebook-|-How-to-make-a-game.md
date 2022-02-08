@@ -1,4 +1,4 @@
-
+# Basics
 ### || or
 ### && and
 ### += 
@@ -6,6 +6,11 @@ An expression using the += operator, such as x+=y is equal to x=x+y;
 
 to be continued…
 
+# Functions 
+## Launching(Add force)
+## Obstacles(Crate)
+no svg formats. only png works.
+[2022-2-8 1:47]
 
 ### References
 These official docs gave me great help.
