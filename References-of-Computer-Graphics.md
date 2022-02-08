@@ -14,11 +14,11 @@ Visual Studio
 Games 101
 How to make a game: https://www.youtube.com/watch?v=OR0e-1UBEOU
 
-
 Recommended books:
 * Courses of Ravi Ramamoorthi
 * Fundamentals of Computer Graphics
 * Real-time Rendering
 
-Recommended articles:
- 
+Some applications:
+https://aframe.io/
+https://threejs.org/
