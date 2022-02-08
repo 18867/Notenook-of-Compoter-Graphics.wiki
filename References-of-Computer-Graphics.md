@@ -12,7 +12,7 @@ Visual Studio
 
 ### Courses:
 Games 101
-How to make a game
+How to make a game: https://www.youtube.com/watch?v=OR0e-1UBEOU
 
 
 Recommended books:
