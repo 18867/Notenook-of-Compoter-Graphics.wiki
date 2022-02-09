@@ -11,6 +11,9 @@ to be continued…
 ## Obstacles(Crate)
 no svg formats. only png works.
 [2022-2-8 1:47]
+### Line renderer
+GIMP could be used to make materials.
+[2022-2-9 2:00]
 
 ### References
 These official docs gave me great help.
