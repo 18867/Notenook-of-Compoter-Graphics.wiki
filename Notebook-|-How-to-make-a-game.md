@@ -15,6 +15,9 @@ no svg formats. only png works.
 GIMP could be used to make materials.
 [2022-2-9 2:00]
 
+Rigidbody2D ——lower case of B
+UnityEngine.Time.deltaTime——capital case of T
+
 ### References
 These official docs gave me great help.
 https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/
